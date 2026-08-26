@@ -1,0 +1,7 @@
+{
+  "name": "3D Object Analyzer",
+  "description": "Analyze physical objects in full 3D from photos with AI-powered geometry estimation, spatial dimensions, material breakdown, and interactive 3D mesh rendering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
